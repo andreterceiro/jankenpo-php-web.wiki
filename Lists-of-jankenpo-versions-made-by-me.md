@@ -1,0 +1,1 @@
+[link](https://www.terceiro.com.br/jankenpo.html)
